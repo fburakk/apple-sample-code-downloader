@@ -1,0 +1,17 @@
+# Downloaded Apple sample code — NEVER commit this (it's Apple's, and it's ~30 GB).
+samples/
+*.zip
+
+# Run artifacts
+failures.log
+download.log
+.tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# macOS
+.DS_Store
